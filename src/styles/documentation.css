@@ -1,0 +1,218 @@
+/* documentation.css */
+.documentation-page {
+    width: 90%;
+    max-width: 1400px;
+    margin: 6rem auto;
+}
+
+.documentation-page h1 {
+    font-size: 2.6rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+    background: linear-gradient(90deg, #00d9ff, #10b981);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.documentation-page .subtitle {
+    font-size: 1.1rem;
+    /* color: #ccc; */
+    line-height: 1.8;
+    margin-bottom: 3rem;
+}
+
+.documentation-page .card {
+    background: rgba(0, 217, 255, 0.03);
+    border-radius: 16px;
+    padding: 3rem;
+}
+
+.documentation-page .section {
+    margin-bottom: 3.5rem;
+}
+
+.documentation-page .section h2 {
+    font-size: 1.8rem;
+    color: #00d9ff;
+    margin-bottom: 0.6rem;
+}
+
+.documentation-page .section p {
+    font-size: 1.05rem;
+    color: #ddd;
+    line-height: 1.75;
+}
+
+.documentation-page .docs {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-top: 2.5rem;
+}
+
+.documentation-page .doc-item {
+    background: rgba(255, 255, 255, 0.04);
+    border-radius: 16px;
+    padding: 2.2rem;
+    transition: transform 0.3s ease, background 0.3s ease;
+    border: 1px solid transparent;
+}
+
+.documentation-page .doc-item:hover {
+    transform: translateY(-6px);
+    background: rgba(0, 217, 255, 0.07);
+    border-color: rgba(0, 217, 255, 0.2);
+}
+
+.documentation-page .doc-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.documentation-page .doc-title {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #00d9ff;
+}
+
+.documentation-page .doc-title i {
+    font-size: 1.9rem;
+    color: #00d9ff;
+}
+
+.documentation-page .status {
+    font-size: 0.85rem;
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    background: rgba(16, 185, 129, 0.15);
+    color: #10b981;
+    font-weight: 600;
+}
+
+.documentation-page .doc-item p {
+    font-size: 1.05rem;
+    line-height: 1.75;
+    color: #ddd;
+    max-width: 900px;
+}
+
+.documentation-page .cta {
+    margin-top: 4rem;
+    padding-top: 2.5rem;
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.documentation-page .cta h3 {
+    font-size: 1.6rem;
+    /* color: #00d9ff; */
+    margin-bottom: 1rem;
+}
+
+.documentation-page .cta p {
+    font-size: 1.05rem;
+    /* color: #ccc; */
+    margin-bottom: 2rem;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.documentation-page .cta-button {
+    display: inline-block;
+    padding: 0.8rem 2rem;
+    border-radius: 30px;
+    border: 1px solid #00d9ff;
+    /* color: #00d9ff; */
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    /* background: transparent; */
+    cursor: pointer;
+}
+
+.documentation-page .cta-button:hover {
+    background: #00d9ff;
+    color: #000;
+}
+
+/* زر تبديل اللغة */
+.lang-switch {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: #0ea5e9;
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 14px;
+    z-index: 1000;
+    transition: background 0.3s ease;
+}
+
+.lang-switch:hover {
+    background: #0284c7;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+    .documentation-page {
+        width: 94%;
+    }
+    
+    .documentation-page .card {
+        padding: 2.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .documentation-page {
+        margin: 4rem auto;
+        width: 96%;
+    }
+    
+    .documentation-page h1 {
+        font-size: 2rem;
+    }
+    
+    .documentation-page .card {
+        padding: 2rem;
+    }
+    
+    .documentation-page .doc-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+    
+    .documentation-page .doc-title {
+        font-size: 1.2rem;
+    }
+    
+    .documentation-page .doc-item p {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .documentation-page .card {
+        padding: 1.5rem;
+    }
+    
+    .documentation-page .cta h3 {
+        font-size: 1.4rem;
+    }
+    
+    .documentation-page .cta-button {
+        padding: 0.7rem 1.5rem;
+        font-size: 0.95rem;
+    }
+}

@@ -1,0 +1,100 @@
+.landing {
+  font-family: system-ui, sans-serif;
+  color: #020617;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* HERO */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(135deg, #020617, #0f172a);
+  color: white;
+  text-align: center;
+}
+
+.subtitle {
+  margin: 20px 0;
+  opacity: 0.9;
+}
+
+/* BUTTONS */
+.btn {
+  padding: 14px 28px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.primary {
+  background: #22c55e;
+  color: black;
+}
+
+.secondary {
+  background: white;
+  color: black;
+}
+
+/* SECTIONS */
+.about,
+.workflow,
+.cta {
+  padding: 80px 0;
+  text-align: center;
+}
+
+.features {
+  padding: 80px 0;
+  background: #f8fafc;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+}
+
+.feature-card {
+  background: white;
+  padding: 24px;
+  border-radius: 14px;
+}
+
+/* STEPS */
+.steps {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.step span {
+  font-size: 32px;
+  font-weight: bold;
+  color: #22c55e;
+}
+
+/* SLIDER */
+.slider-captcha {
+  margin-top: 30px;
+}
+
+.slider-captcha input {
+  width: 100%;
+  max-width: 320px;
+}
+
+/* FOOTER */
+.footer {
+  background: #020617;
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+}

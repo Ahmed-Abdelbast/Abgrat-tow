@@ -1,0 +1,204 @@
+/* how-it-works.css */
+.how-it-works-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+.how-it-works-container .main-title {
+    font-size: 3rem;
+    font-weight: 900;
+    text-align: center;
+    background: linear-gradient(90deg, #00f2ff, #a78bfa);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 15px;
+}
+
+.how-it-works-container .section-text {
+    margin-bottom: 50px;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 1rem;
+    line-height: 1.6;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.how-it-works-container .section-title {
+    font-size: 2rem;
+    color: #00f2ff;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.how-it-works-container .cards-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.how-it-works-container .card {
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 20px;
+    padding: 25px 20px;
+    text-align: center;
+    transition: transform 0.3s ease, background 0.3s ease;
+    border: 1px solid transparent;
+}
+
+.how-it-works-container .card:hover {
+    transform: translateY(-10px);
+    background: rgba(255, 255, 255, 0.05);
+    border-color: rgba(0, 242, 255, 0.2);
+}
+
+.how-it-works-container .card .icon-container {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.how-it-works-container .card h3 {
+    color: #fff;
+    font-size: 1.5rem;
+    margin-bottom: 12px;
+}
+
+.how-it-works-container .card p {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    text-align: left;
+}
+
+.how-it-works-container .demo-section {
+    background: #004e92;
+    padding: 40px 25px;
+    border-radius: 20px;
+    margin-bottom: 50px;
+}
+
+.how-it-works-container .demo-section h2 {
+    color: #00f2ff;
+    font-size: 2rem;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.how-it-works-container .demo-cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+@media (min-width: 768px) {
+    .how-it-works-container .demo-cards {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.how-it-works-container .demo-card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    padding: 25px;
+}
+
+.how-it-works-container .demo-card h3 {
+    color: #fff;
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+}
+
+.how-it-works-container .demo-card p {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.how-it-works-container .cta-container {
+    text-align: center;
+    margin: 50px 0;
+}
+
+.how-it-works-container .cta-primary {
+    display: inline-block;
+    padding: 15px 50px;
+    background: linear-gradient(135deg, #00f2ff, #a78bfa);
+    color: #000;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 700;
+    margin: 5px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.how-it-works-container .cta-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0, 242, 255, 0.3);
+}
+
+/* زر تبديل اللغة */
+.lang-switch {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: #0ea5e9;
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 14px;
+    z-index: 1000;
+    transition: background 0.3s ease;
+}
+
+.lang-switch:hover {
+    background: #0284c7;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .how-it-works-container .cards-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .how-it-works-container .main-title {
+        font-size: 2.5rem;
+    }
+    
+    .how-it-works-container {
+        padding: 40px 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .how-it-works-container .main-title {
+        font-size: 2rem;
+    }
+    
+    .how-it-works-container .section-title {
+        font-size: 1.5rem;
+    }
+    
+    .how-it-works-container .cta-primary {
+        padding: 12px 30px;
+        font-size: 0.9rem;
+        margin: 5px 0;
+        display: block;
+        width: 100%;
+        max-width: 300px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    
+    .how-it-works-container .cta-container {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+}

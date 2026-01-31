@@ -1,0 +1,142 @@
+/* contact.css */
+.contact-page {
+    width: 90%;
+    margin: 6rem auto;
+}
+
+.contact-page h1 {
+    font-size: 2.6rem;
+    font-weight: 800;
+    margin-bottom: 1.2rem;
+    background: linear-gradient(90deg, #00d9ff, #10b981);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.contact-page .subtitle {
+    font-size: 1.05rem;
+    color: #ccc;
+    margin-bottom: 3.5rem;
+    line-height: 1.7;
+    max-width: 720px;
+}
+
+/* ===== GRID ===== */
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.contact-card {
+    background: rgba(0, 217, 255, 0.03);
+    border: 1px solid rgba(0, 217, 255, 0.25);
+    border-radius: 18px;
+    padding: 3rem 2.2rem;
+    text-align: center;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(0, 217, 255, 0.5);
+}
+
+.contact-card i {
+    font-size: 2.6rem;
+    color: #00d9ff;
+    margin-bottom: 1rem;
+}
+
+.contact-card h3 {
+    font-size: 1.45rem;
+    color: #fff;
+    margin-bottom: 0.8rem;
+}
+
+.contact-card p {
+    font-size: 1.02rem;
+    line-height: 1.7;
+    color: #ddd;
+    margin-bottom: 1rem;
+    min-height: 80px;
+}
+
+.email {
+    display: inline-block;
+    margin-top: 0.3rem;
+    color: #00d9ff;
+    font-weight: 600;
+    font-size: 1.05rem;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.email:hover {
+    color: #10b981;
+    text-decoration: underline;
+}
+
+.note {
+    margin-top: 4rem;
+    padding-top: 2.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    font-size: 0.95rem;
+    color: #999;
+    line-height: 1.7;
+    text-align: center;
+}
+
+.note strong {
+    color: #fff;
+}
+
+/* زر تبديل اللغة */
+.lang-switch {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: #0ea5e9;
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 14px;
+    z-index: 1000;
+    transition: background 0.3s ease;
+}
+
+.lang-switch:hover {
+    background: #0284c7;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+    .contact-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-page h1 {
+        font-size: 2rem;
+    }
+
+    .contact-page {
+        width: 94%;
+    }
+    
+    .contact-card {
+        padding: 2rem 1.5rem;
+    }
+    
+    .contact-card p {
+        min-height: auto;
+    }
+}

@@ -1,0 +1,98 @@
+/* cookie-policy.css */
+.cookie-policy-container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 60px 20px;
+}
+
+.cookie-policy-container h1 {
+    font-size: 34px;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.cookie-policy-container h2 {
+    font-size: 22px;
+    margin-top: 45px;
+    color: #0ea5e9;
+}
+
+.cookie-policy-container p {
+    font-size: 16px;
+    color: #e5e5e5;
+    line-height: 1.9;
+}
+
+.cookie-policy-container ul {
+    padding-right: 22px;
+}
+
+.cookie-policy-container li {
+    font-size: 16px;
+    color: #e5e5e5;
+    line-height: 1.9;
+    margin-bottom: 8px;
+}
+
+.cookie-policy-container .section {
+    margin-bottom: 35px;
+}
+
+.cookie-policy-container .email {
+    color: #0ea5e9;
+    font-weight: bold;
+}
+
+/* زر تبديل اللغة */
+.lang-switch {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: #0ea5e9;
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 14px;
+    z-index: 1000;
+    transition: background 0.3s ease;
+}
+
+.lang-switch:hover {
+    background: #0284c7;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .cookie-policy-container {
+        padding: 40px 15px;
+    }
+    
+    .cookie-policy-container h1 {
+        font-size: 28px;
+    }
+    
+    .cookie-policy-container h2 {
+        font-size: 20px;
+    }
+    
+    .cookie-policy-container p,
+    .cookie-policy-container li {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .cookie-policy-container {
+        padding: 30px 12px;
+    }
+    
+    .cookie-policy-container h1 {
+        font-size: 24px;
+    }
+    
+    .cookie-policy-container h2 {
+        font-size: 18px;
+    }
+}

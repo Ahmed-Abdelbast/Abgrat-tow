@@ -1,0 +1,114 @@
+/* hipaa.css */
+.hipaa-page {
+    max-width: 820px;
+    margin: 6rem auto;
+    padding: 0 1.5rem;
+}
+
+.hipaa-page h1 {
+    font-size: 2.6rem;
+    font-weight: 800;
+    margin-bottom: 1.2rem;
+    background: linear-gradient(90deg, #00d9ff, #10b981);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.hipaa-page .card {
+    background: rgba(0, 217, 255, 0.03);
+    border: 1px solid rgba(0, 217, 255, 0.3);
+    border-radius: 14px;
+    padding: 2.8rem;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.hipaa-page .card:hover {
+    border-color: rgba(0, 217, 255, 0.5);
+    transform: translateY(-5px);
+}
+
+.hipaa-page .card p {
+    font-size: 1.05rem;
+    line-height: 1.75;
+    color: #ddd;
+    margin-bottom: 1.8rem;
+}
+
+.hipaa-page .list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.hipaa-page .list-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #00d9ff;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+.hipaa-page .list-item:hover {
+    color: #10b981;
+}
+
+.hipaa-page .list-item i {
+    font-size: 1.2rem;
+}
+
+.hipaa-page .note {
+    margin-top: 2.5rem;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    font-size: 0.95rem;
+    color: #999;
+    line-height: 1.7;
+}
+
+/* زر تبديل اللغة */
+.lang-switch {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: #0ea5e9;
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 14px;
+    z-index: 1000;
+    transition: background 0.3s ease;
+}
+
+.lang-switch:hover {
+    background: #0284c7;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .hipaa-page {
+        margin: 4rem auto;
+    }
+    
+    .hipaa-page h1 {
+        font-size: 2rem;
+    }
+    
+    .hipaa-page .card {
+        padding: 1.8rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .hipaa-page .card {
+        padding: 1.5rem;
+    }
+    
+    .hipaa-page .list-item {
+        font-size: 0.95rem;
+    }
+}
